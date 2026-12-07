@@ -1,0 +1,13 @@
+node_modules/
+.wrangler/
+.scratch/
+.playwright-cli/
+dist/
+bundled/
+coverage/
+test-results/
+playwright-report/
+*.log
+.env*
+.dev.vars*
+design-qa.md
